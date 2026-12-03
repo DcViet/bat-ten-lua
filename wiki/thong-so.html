@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thông số kỹ thuật | Catch It! Wiki</title>
+<meta name="description" content="Mọi hằng số cân bằng nằm trong config.gd . Đơn vị: pixel logic, giây. Vật lý # Thông số Giá trị Khung chơi 340 × 520 Tần số mô phỏng 120 tick/giây Trọng lự">
+<meta property="og:title" content="Thông số kỹ thuật | Catch It! Wiki">
+<meta property="og:description" content="Mọi hằng số cân bằng nằm trong config.gd . Đơn vị: pixel logic, giây. Vật lý # Thông số Giá trị Khung chơi 340 × 520 Tần số mô phỏng 120 tick/giây Trọng lự">
+<meta property="og:image" content="https://dcviet.github.io/bat-ten-lua/og-image.png">
+<link rel="icon" href="img/icon-512.png">
+<link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+<header class="top">
+  <button class="menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><img src="img/icon-512.png" alt=""><span>Catch It! Wiki</span></a>
+  <form class="search" role="search" autocomplete="off"><input type="search" placeholder="Tìm trong wiki…" aria-label="Tìm trong wiki"><div class="results" hidden></div></form>
+  <a class="btn small" href="../">▶ Chơi ngay</a>
+</header>
+<div class="layout">
+  <aside class="side" id="side"><div class="nav-group"><div class="nav-h">Khám phá</div><a href="index.html">Trang chính</a><a href="catch-it.html">Catch It! (tổng quan)</a></div><div class="nav-group"><div class="nav-h">Lối chơi</div><a href="cach-choi.html">Cách chơi</a><a href="ten-lua.html">Tên lửa</a><a href="meo.html">Mẹo chơi</a></div><div class="nav-group"><div class="nav-h">Màn chơi</div><a href="man-thap.html">Bắt bằng tháp</a><a href="man-tau.html">Đáp tàu biển</a></div><div class="nav-group"><div class="nav-h">Luật & điểm</div><a href="nhien-lieu.html">Nhiên liệu & lượt chơi</a><a href="gio.html">Gió</a><a href="huy-chuong.html">Huy chương & điểm</a><a href="hoan-hao.html">Bắt hoàn hảo</a></div><div class="nav-group"><div class="nav-h">Tính năng</div><a href="xem-lai.html">Xem lại</a><a href="toc-do.html">Tốc độ & km/h</a><a href="chia-se.html">Chia sẻ điểm</a><a href="cai-dat.html">Cài đặt</a></div><div class="nav-group"><div class="nav-h">Tham khảo</div><a href="nen-tang.html">Nền tảng & tải về</a><a href="quyen-rieng-tu.html">Quyền riêng tư</a><a href="thong-so.html" class="cur">Thông số kỹ thuật</a><a href="phien-ban.html">Lịch sử phiên bản</a><a href="hoi-dap.html">Hỏi đáp</a></div>
+    <div class="nav-group"><div class="nav-h">Liên kết</div><a href="../">▶ Chơi bản web</a><a href="../privacy.html">Quyền riêng tư</a><a href="https://github.com/DcViet/bat-ten-lua/issues">Góp ý / báo lỗi</a></div>
+  </aside>
+  <main class="article">
+    <div class="crumbs"><a href="index.html">Catch It! Wiki</a> › <span>Tham khảo</span> › <b>Thông số kỹ thuật</b></div>
+    <h1 class="ptitle">Thông số kỹ thuật</h1>
+    
+    <nav class="toc"><div class="toc-h">Mục lục</div><ol><li><a href="#vat-ly">Vật lý</a></li><li><a href="#luat-choi">Luật chơi</a></li><li><a href="#xem-lai">Xem lại</a></li></ol></nav>
+    <div class="content">
+<p>Mọi hằng số cân bằng nằm trong <code>config.gd</code>. Đơn vị: pixel logic, giây.</p>
+<h2 id="vat-ly"><span>Vật lý</span><a class="anchor" href="#vat-ly" aria-label="Liên kết tới mục này">#</a></h2>
+<table class="wikitable "><thead><tr><th>Thông số</th><th>Giá trị</th></tr></thead><tbody><tr><td>Khung chơi</td><td>340 × 520</td></tr><tr><td>Tần số mô phỏng</td><td>120 tick/giây</td></tr><tr><td>Trọng lực khi lái</td><td>240 px/s²</td></tr><tr><td>Xung lên mỗi chạm</td><td>115 px/s</td></tr><tr><td>Xung ngang mỗi chạm</td><td>38 px/s</td></tr><tr><td>Cản ngang</td><td>vx giảm 0,5 lần mỗi giây</td></tr><tr><td>Gia tốc phóng</td><td>520 px/s²</td></tr><tr><td>Rơi nghiêng: v₀, gia tốc</td><td>50 px/s, 25 px/s²</td></tr><tr><td>Rơi thẳng (màn tàu): v₀</td><td>80 px/s</td></tr><tr><td>Tên lửa: rộng, cao</td><td>14, 70</td></tr></tbody></table>
+<h2 id="luat-choi"><span>Luật chơi</span><a class="anchor" href="#luat-choi" aria-label="Liên kết tới mục này">#</a></h2>
+<table class="wikitable "><thead><tr><th>Thông số</th><th>Giá trị</th></tr></thead><tbody><tr><td>Bình nhiên liệu</td><td>40</td></tr><tr><td>Ngưỡng huy chương đồng / bạc / vàng</td><td>3 / 5 / 8</td></tr><tr><td>Gió</td><td>±min(25, 5·s) px/s²</td></tr><tr><td>Chờ phóng lại sau nổ</td><td>0,25 giây</td></tr><tr><td>Chờ trên bảng kết quả</td><td>1 giây</td></tr></tbody></table>
+<h2 id="xem-lai"><span>Xem lại</span><a class="anchor" href="#xem-lai" aria-label="Liên kết tới mục này">#</a></h2>
+<table class="wikitable "><thead><tr><th>Thông số</th><th>Giá trị</th></tr></thead><tbody><tr><td>Ghi thêm sau bắt / nổ</td><td>0,9 giây</td></tr><tr><td>Tốc độ phát</td><td>0,5×</td></tr><tr><td>Cận cảnh</td><td>2× trong 1 giây cuối</td></tr><tr><td>Slow-motion khi càng khép</td><td>0,35 giây thật, 30% tốc độ</td></tr></tbody></table>
+<p>Các điều kiện bắt / đáp: xem <a href="man-thap.html">Bắt bằng tháp</a> và <a href="man-tau.html">Đáp tàu biển</a>. Ngưỡng “hoàn hảo”: <a href="hoan-hao.html">Bắt hoàn hảo</a>.</p></div>
+    <div class="cats"><span>Thể loại:</span> <a href="index.html">Tham khảo</a></div>
+    <div class="related"><div class="related-h">Xem thêm trong “Tham khảo”</div><a href="nen-tang.html">Nền tảng & tải về</a><a href="quyen-rieng-tu.html">Quyền riêng tư</a><a href="phien-ban.html">Lịch sử phiên bản</a><a href="hoi-dap.html">Hỏi đáp</a></div>
+  </main>
+</div>
+<footer><span>Nội dung wiki theo cấu hình game bản 1.0.2 · Không liên kết với bên thứ ba.</span> <a href="../privacy.html">Quyền riêng tư</a> <a href="https://github.com/DcViet/bat-ten-lua/issues">Góp ý</a> <a href="../">Chơi ngay</a></footer>
+<script src="search-index.js"></script>
+<script src="wiki.js"></script>
+</body>
+</html>
